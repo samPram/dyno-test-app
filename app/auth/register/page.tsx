@@ -126,11 +126,13 @@ export default function RegisterPage() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="customer">Customer - Request dyno testing services</SelectItem>
-                    <SelectItem value="operator">Operator - Conduct dyno tests</SelectItem>
+                    <SelectItem value="operator">Operator - Conduct dyno tests and manage test queue</SelectItem>
+                    <SelectItem value="admin">Admin - Manage users and system configuration</SelectItem>
+                    <SelectItem value="superadmin">Superadmin - Full system access and control</SelectItem>
                   </SelectContent>
                 </Select>
                 <p className="text-xs text-muted-foreground">
-                  Admin accounts require approval. Contact support for admin access.
+                  Admin and Superadmin accounts have elevated privileges. Choose appropriate role based on your responsibilities.
                 </p>
               </div>
 

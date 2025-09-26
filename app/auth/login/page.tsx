@@ -109,9 +109,10 @@ export default function LoginPage() {
             <div className="mt-6 p-4 bg-muted rounded-lg">
               <p className="text-sm font-medium text-foreground mb-2">Demo Credentials:</p>
               <div className="text-xs text-muted-foreground space-y-1">
-                <p>Admin: admin@dynotest.com</p>
                 <p>Customer: customer@example.com</p>
                 <p>Operator: operator@dynotest.com</p>
+                <p>Admin: admin@dynotest.com</p>
+                <p>Superadmin: superadmin@dynotest.com</p>
                 <p>Password: password123</p>
               </div>
             </div>
